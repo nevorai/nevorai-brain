@@ -1,6 +1,6 @@
 # Nevorai Bookings: prices
 
-Last checked: 2026-11-07 (generated from the live price list by tools/build-pricing.py; do not edit by hand).
+Last checked: 2026-12-31 (generated from the live price list by tools/build-pricing.py; do not edit by hand).
 
 All prices are in Indian rupees. Prices marked "+ GST" have 18% GST added on the invoice.
 

@@ -1,6 +1,6 @@
 # Nevorai Flow: prices
 
-Last checked: 2026-11-07 (generated from the live plan table by tools/build-pricing.py; do not edit by hand).
+Last checked: 2026-12-31 (generated from the live plan table by tools/build-pricing.py; do not edit by hand).
 
 All prices are in Indian rupees. Yearly plans save about 2 months. Extra views can be bought any time from the Billing page inside Flow. You can move to a bigger plan any time and pay only the difference. No free trial; the 7-day money-back guarantee covers the first paid plan.
 

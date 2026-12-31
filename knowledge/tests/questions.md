@@ -1,10 +1,10 @@
 # Test questions with the right answers
-Last checked: 2026-11-07.
+Last checked: 2026-12-31.
 
 Used to test every AI employee before it goes live: the AI must answer each of these correctly, in the customer's language, from the documents. Add real customer questions here as they come.
 
 ## Prices
-- Q: Connect price kya hai? → Basic Rs 1,499/month + GST, Growth 2,999, Pro 7,999, Scale 10,999; yearly 12 for 10. (products/connect/pricing.md)
+- Q: Connect price kya hai? → Automate Rs 1,499/month + GST, Team 2,999, Pro 9,999; yearly 12 for 10. (products/connect/pricing.md)
 - Q: Flow ka Pro plan kitne ka hai? → Rs 1,999 a month or Rs 19,990 a year, 200 views a day. (products/flow/pricing.md)
 - Q: Is there a Flow plan with unlimited views? → Enterprise, Rs 5,999 a month or Rs 59,990 a year.
 - Q: Bookings Pro price? → Rs 299 a month + GST; removes the Nevorai name.
@@ -12,7 +12,7 @@ Used to test every AI employee before it goes live: the AI must answer each of t
 - Q: AI employees ka price? → Not final; the team will quote. Hand over.
 
 ## Product facts
-- Q: Can I use my existing WhatsApp number? → Yes, moved to the WhatsApp Business API; the normal app stops on that number.
+- Q: Can I use my existing WhatsApp number? → Yes. A WhatsApp Business app number keeps working in the app too.
 - Q: Does Connect sync with Google Calendar? → Not yet. Hand over if needed.
 - Q: Courses pe commission kitna? → 0%; students pay your Razorpay directly.
 - Q: Do parents pay Nevorai in Academy? → No, fees go to the academy's own account.
